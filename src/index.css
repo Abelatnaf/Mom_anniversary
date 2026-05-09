@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: 'Montserrat', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #fdfcf0;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(252, 159, 255, 0.12), transparent 40%),
+    radial-gradient(circle at 85% 0%, rgba(254, 214, 255, 0.2), transparent 35%),
+    radial-gradient(circle at 50% 80%, rgba(255, 140, 140, 0.08), transparent 30%);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+#root {
+  min-height: 100vh;
+}

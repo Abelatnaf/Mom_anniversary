@@ -1,0 +1,106 @@
+[
+  {
+    "id": "2017-01",
+    "year": 2017,
+    "src": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Mom smiling in the sunlight",
+    "caption": "The year we started collecting little memories together.",
+    "tags": ["Mom Alone"]
+  },
+  {
+    "id": "2017-02",
+    "year": 2017,
+    "src": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Mom and Dad standing side by side",
+    "caption": "Two hearts, one team, always showing us what love looks like.",
+    "tags": ["Mom & Dad"]
+  },
+  {
+    "id": "2018-01",
+    "year": 2018,
+    "src": "https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Family group photo together",
+    "caption": "A full house and a fuller heart.",
+    "tags": ["Family"]
+  },
+  {
+    "id": "2019-01",
+    "year": 2019,
+    "src": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Mom laughing candidly",
+    "caption": "Your laugh has always been our favorite sound.",
+    "tags": ["Mom Alone"]
+  },
+  {
+    "id": "2019-02",
+    "year": 2019,
+    "src": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Mom and Dad with the kids",
+    "caption": "Our safest place has always been right next to you both.",
+    "tags": ["Family", "Mom & Dad"]
+  },
+  {
+    "id": "2020-01",
+    "year": 2020,
+    "src": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Mom surrounded by her kids",
+    "caption": "You turned ordinary days into stories we still tell.",
+    "tags": ["Family"]
+  },
+  {
+    "id": "2021-01",
+    "year": 2021,
+    "src": "https://images.unsplash.com/photo-1464863979621-258859e62245?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Mom and Dad on a special day",
+    "caption": "Still each other's favorite person after all these years.",
+    "tags": ["Mom & Dad"]
+  },
+  {
+    "id": "2022-01",
+    "year": 2022,
+    "src": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Portrait of Mom outdoors",
+    "caption": "Grace, strength, and kindness in one frame.",
+    "tags": ["Mom Alone"]
+  },
+  {
+    "id": "2022-02",
+    "year": 2022,
+    "src": "https://images.unsplash.com/photo-1609220136736-443140cffec6?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Family moment at an event",
+    "caption": "You make every celebration feel like home.",
+    "tags": ["Family"]
+  },
+  {
+    "id": "2023-01",
+    "year": 2023,
+    "src": "https://images.unsplash.com/photo-1484863137850-59afcfe05386?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Mom and Dad with all kids",
+    "caption": "The people we love most in one perfect photo.",
+    "tags": ["Family", "Mom & Dad"]
+  },
+  {
+    "id": "2024-01",
+    "year": 2024,
+    "src": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Mom smiling during a trip",
+    "caption": "Your joy is still contagious to everyone around you.",
+    "tags": ["Mom Alone"]
+  },
+  {
+    "id": "2025-01",
+    "year": 2025,
+    "src": "https://images.unsplash.com/photo-1519340241574-2cec6aef0c01?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Recent family portrait",
+    "caption": "A new chapter, same love, same warmth.",
+    "tags": ["Family"]
+  },
+  {
+    "id": "2026-01",
+    "year": 2026,
+    "src": "https://images.unsplash.com/photo-1494790108755-2616b612b786?auto=format&fit=crop&w=1200&q=80",
+    "alt": "Mom and Dad looking at each other",
+    "caption": "Still writing the most beautiful love story for us to learn from.",
+    "tags": ["Mom & Dad"]
+  }
+]
